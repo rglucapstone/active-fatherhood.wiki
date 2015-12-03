@@ -4,9 +4,9 @@ _Como podemos hacer para que la tecnología influya en la paternidad activa?_
 **Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
 
 ### #2
-**Insight:** Los padres desean hacer preguntas a otros padres con experiencias similares.
-Como podemos hacer que los padres puedan realizar preguntas a otros padres?
-**Hipótesis:** Nosotros creemos que brindando un sitio colaborativo para padres conseguiremos que los padres puedan realizar preguntas y así aclarar sus dudas. Esto lo sabremos cuando las respuestas dadas por los otros padres sean validadas.
+**Insight:** Los padres desean hacer preguntas a otros padres con experiencias similares.  
+Como podemos hacer que los padres puedan realizar preguntas a otros padres?  
+**Hipótesis:** Nosotros creemos que brindando un sitio colaborativo para padres conseguiremos que los padres puedan realizar preguntas y así aclarar sus dudas. Esto lo sabremos cuando las respuestas dadas por los otros padres sean validadas.  
 
 ### #3
 **Insight:** Los padres desean compartir sus problemas con libertad.
