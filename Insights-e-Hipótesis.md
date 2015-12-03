@@ -9,15 +9,19 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 **Hipótesis:** Nosotros creemos que agregando un buscador de palabras claves podemos ayudar al padre a encontrar lo que necesita de forma rápida. Esto lo sabremos cuando se vea un uso elevado del buscador.  
 **Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.
 
+### #3
+**Insight:** Los padres desean obtener información de otros padres con experiencias similares.  
+_Cómo podemos hacer que los padres puedan obtener información de otros padres?_  
+**Hipótesis:** Nosotros creemos que permitiendo a los padres realizar preguntas, podemos hacer que otros padres que tengan conocimiento puedan responder dichas preguntas. Sabremos esto cuando notemos que los padres estén interesados en responder.
+
+
+
 ### #1
 **Insight:** Los padres están interesados en un medio de información que los ayuden con las tareas de paternidad.  
 _Cómo podemos hacer para que las tecnologías de información influyan en la paternidad activa?_  
 **Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
 
-### #2
-**Insight:** Los padres desean hacer preguntas a otros padres con experiencias similares.  
-_Cómo podemos hacer que los padres puedan realizar preguntas a otros padres?_  
-**Hipótesis:** Nosotros creemos que brindando un sitio colaborativo para padres conseguiremos que los padres puedan realizar preguntas y así aclarar sus dudas. Esto lo sabremos cuando las respuestas dadas por los otros padres sean validadas por los propios padres como útiles.
+
 
 ### #3
 **Insight:** Los padres desean compartir sus problemas con libertad.  
