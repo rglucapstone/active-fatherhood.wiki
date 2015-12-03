@@ -23,3 +23,8 @@ _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de prob
 **Insight:** Los padres buscan información profesional sobre temas como salud, educación, leyes, etc. relacionados con la crianza de sus hijos.  
 _Cómo podemos hacer para que los padres puedan obtener información profesional de expertos en diferentes áreas?_  
 **Hipótesis:** Nosotros creemos que permitiendo agregar la profesión e información de contacto en los perfiles de usuario, entonces los profesionales como pediatras, doctores, abogados, etc, podrían estar interesados en participar y brindar información confiable. Nosotros sabremos que esto es verdad cuando los padres accedan con más frecuencia al perfil de los profesionales.
+
+### #6
+**Insight:** Padres buscan información validada acerca de paternidad.  
+_Cómo podemos hacer para que los padres obtengan información de padres con credibilidad?_  
+**Hipótesis:** Nosotros creemos que creando perfiles de usuario con información de las aportaciones realizadas y valoradas, lograremos que los padres puedan elegir información más confiable. Sabremos que esto es verdad cuando se identifique que los padres acceden con frecuencia a perfiles de usuario.
