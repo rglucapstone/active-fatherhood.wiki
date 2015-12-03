@@ -1,4 +1,9 @@
 ### #1
+**Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
+_Cómo podemos hacer para que los padres puedan acceder a la información en base a su necesidad de forma fácil y rápida?_  
+**Hipótesis:** Nosotros creemos que categorizando el contenido en tópicos generales relacionados con crianza, conseguiremos que los padres puedan buscar lo que necesitan de forma eficiente y rápida. 
+
+### #1
 **Insight:** Los padres están interesados en un medio de información que los ayuden con las tareas de paternidad.  
 _Cómo podemos hacer para que las tecnologías de información influyan en la paternidad activa?_  
 **Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
@@ -15,10 +20,7 @@ _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de prob
 **Hipótesis2:** Nosotros creemos que permitiendo a los padres compartir  sus problemas de manera anónima.  
 **Hipótesis3:** Creemos que si los padres no necesitasen registrarse antes o iniciar sesión para participar, estos se sienten libres para compartir sus experiencias con los demás.
 
-### #4
-**Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
-_Cómo podemos hacer para que los padres puedan acceder a la información en base a su necesidad de forma fácil y rápida?_  
-**Hipótesis:** Nosotros creemos que categorizando el contenido en tópicos generales relacionados con crianza, conseguiremos que los padres puedan buscar lo que necesitan de forma eficiente y rápida. 
+
 
 ### #5
 **Insight:** Los padres desean mejorar relaciones con sus hijos.  
