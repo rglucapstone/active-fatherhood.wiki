@@ -6,7 +6,7 @@ _Cómo podemos hacer para que la tecnología influya en la paternidad activa?_
 ### #2
 **Insight:** Los padres desean hacer preguntas a otros padres con experiencias similares.  
 _Cómo podemos hacer que los padres puedan realizar preguntas a otros padres?_  
-**Hipótesis:** Nosotros creemos que brindando un sitio colaborativo para padres conseguiremos que los padres puedan realizar preguntas y así aclarar sus dudas. Esto lo sabremos cuando las respuestas dadas por los otros padres sean validadas.  
+**Hipótesis:** Nosotros creemos que brindando un sitio colaborativo para padres conseguiremos que los padres puedan realizar preguntas y así aclarar sus dudas. Esto lo sabremos cuando las respuestas dadas por los otros padres sean validadas por los propios padres como útiles.
 
 ### #3
 **Insight:** Los padres desean compartir sus problemas con libertad.  
