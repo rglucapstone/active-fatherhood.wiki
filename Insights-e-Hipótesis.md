@@ -1,6 +1,6 @@
 ### #1
 **Insight:** Los padres están interesados en un medio de información que los ayuden con las tareas de paternidad.  
-_Cómo podemos hacer para que la tecnología influya en la paternidad activa?_  
+_Cómo podemos hacer para que las tecnologías de información influyan en la paternidad activa?_  
 **Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
 
 ### #2
