@@ -18,33 +18,3 @@ _Cómo podemos hacer que los padres puedan obtener información de otros padres?
 **Insight:** Los padres desean compartir sus problemas con libertad.
 _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de problemas sin temor a prejuicios o vergüenza?_    
 **Hipótesis:** Nosotros creemos que permitiendo crear perfiles anónimos para los padres ellos se sentirán libres de compartir cualquier tipo de problema. Sabremos que esto es verdad cuando los padres creen un perfil indiquen que desean mantener privacidad en sus datos.
-
-
-### #1
-**Insight:** Los padres están interesados en un medio de información que los ayuden con las tareas de paternidad.  
-_Cómo podemos hacer para que las tecnologías de información influyan en la paternidad activa?_  
-**Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
-
-### #3
-  
-
-
-### #5
-**Insight:** Los padres desean mejorar relaciones con sus hijos.  
-_Cómo podemos hacer para que los padres consigan mejorar la relación con sus hijos?_  
-**Hipótesis:** Nosotros creemos que permitiendo a padres acceder a información y experiencia de otros padres con similares necesidades conseguiremos que los padres puedan adquirir tips y consejos de padres experimentados para mejorar la relación con hijos
-
-### #6
-**Insight:** Los padres buscan información profesional sobre temas como salud, educación, leyes, etc. relacionados con la crianza de sus hijos.  
-_Cómo podemos hacer para que los padres puedan obtener información profesional de expertos en diferentes áreas?_  
-**Hipótesis:** Nosotros creemos que atrayendo a profesionales como pediatras, doctores, abogados, etc. para que den opiniones, lograremos que los padres puedan obtener información confiable. Nosotros sabremos que esto es verdad cuando las respuestas dadas por los profesionales sean las más votadas.
-
-
-### #7
-**Insight:** Padres buscan información validada acerca de paternidad.  
-_Cómo podemos hacer para que los padres obtengan información de padres con credibilidad?_  
-**Hipótesis:** Nosotros creemos que creando perfiles de usuario con información de las aportaciones realizadas y valoradas, lograremos que los padres puedan elegir información más confiable. Sabremos que esto es verdad cuando se identifique que los padres acceden con frecuencia a perfiles de usuario.
-
-
-
-
