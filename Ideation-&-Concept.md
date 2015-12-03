@@ -1,4 +1,4 @@
-## Making questions & answering
+### Making questions & answering
 
 **A mobile application that allow interaction between fathers through a reliable and believable system of questions and answers, to help fathers find the best answer to their doubts about parenting.**
 
