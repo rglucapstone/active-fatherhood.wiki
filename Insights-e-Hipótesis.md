@@ -20,7 +20,7 @@ _Cómo podemos hacer para que los padres puedan acceder a la información en bas
 **Hipótesis:** Nosotros creemos que categorizando el contenido en tópicos generales relacionados con crianza, conseguiremos que los padres puedan buscar lo que necesitan de forma eficiente y rápida. 
 
 ### #5
-**Insight:** Los padres desean mejorar relaciones con sus hijos.
+**Insight:** Los padres desean mejorar relaciones con sus hijos.  
 _Cómo podemos hacer para que los padres consigan mejorar la relación con sus hijos?_  
 **Hipótesis:** Nosotros creemos que permitiendo a padres acceder a información y experiencia de otros padres con similares necesidades conseguiremos que los padres puedan adquirir tips y consejos de padres experimentados para mejorar la relación con hijos
 
