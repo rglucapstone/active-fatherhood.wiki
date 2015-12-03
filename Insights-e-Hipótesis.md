@@ -28,7 +28,7 @@ _Cómo podemos hacer para que los padres consigan mejorar la relación con sus h
 ### #6
 **Insight:** Los padres buscan información profesional sobre temas como salud, educación, leyes, etc. relacionados con la crianza de sus hijos.  
 _Cómo podemos hacer para que los padres puedan obtener información profesional de expertos en diferentes áreas?_  
-**Hipótesis:** Nosotros creemos que atrayendo a profesionales como pediatras, doctores, abogados, etc. para que den opiniones, lograremos que los padres puedan obtener información confiable.
+**Hipótesis:** Nosotros creemos que atrayendo a profesionales como pediatras, doctores, abogados, etc. para que den opiniones, lograremos que los padres puedan obtener información confiable. Nosotros sabremos que esto es verdad cuando las respuestas dadas por los profesionales sean las más votadas.
 
 
 ### #7
