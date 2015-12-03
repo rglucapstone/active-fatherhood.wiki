@@ -13,6 +13,7 @@ _Cómo podemos hacer que los padres puedan realizar preguntas a otros padres?_
 _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de problemas sin temor a prejuicios?_  
 **Hipótesis1:** Nosotros creemos que creando un sitio colaborativo para padres, ellos se sentirán más confiados y sin temor a prejuicios para compartir sus problemas con otros padres con quienes no tengan ningún vínculo afectivo.  
 **Hipótesis2:** Nosotros creemos que permitiendo a los padres compartir  sus problemas de manera anónima.  
+**Hipótesis3:** Creemos que si los padres no necesitasen registrarse antes o iniciar sesión para participar, estos se sienten libres para compartir sus experiencias con los demás.
 
 ### #4
 **Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
