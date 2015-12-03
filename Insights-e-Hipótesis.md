@@ -18,3 +18,8 @@ _Cómo podemos hacer que los padres puedan obtener información de otros padres?
 **Insight:** Los padres desean compartir sus problemas con libertad.
 _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de problemas sin temor a prejuicios o vergüenza?_    
 **Hipótesis:** Nosotros creemos que permitiendo crear perfiles anónimos para los padres ellos se sentirán libres de compartir cualquier tipo de problema. Sabremos que esto es verdad cuando los padres creen un perfil indiquen que desean mantener privacidad en sus datos.
+
+### #5
+**Insight:** Los padres buscan información profesional sobre temas como salud, educación, leyes, etc. relacionados con la crianza de sus hijos.  
+_Cómo podemos hacer para que los padres puedan obtener información profesional de expertos en diferentes áreas?_  
+**Hipótesis:** Nosotros creemos que permitiendo agregar la profesión e información de contacto en los perfiles de usuario, entonces los profesionales como pediatras, doctores, abogados, etc, podrían estar interesados en participar y brindar información confiable. Nosotros sabremos que esto es verdad cuando los padres accedan con más frecuencia al perfil de los profesionales.
