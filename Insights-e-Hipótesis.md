@@ -14,6 +14,10 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 _Cómo podemos hacer que los padres puedan obtener información de otros padres?_  
 **Hipótesis:** Nosotros creemos que permitiendo a los padres realizar preguntas, podemos hacer que otros padres que tengan conocimiento puedan responder dichas preguntas. Sabremos esto cuando notemos que los padres estén interesados en responder.
 
+### #4
+**Insight:** Los padres desean compartir sus problemas con libertad.
+_Cómo podemos hacer para que los padres puedan compartir cualquier tipo de problemas sin temor a prejuicios o vergüenza?_    
+**Hipótesis:** Nosotros creemos que permitiendo crear perfiles anónimos para los padres ellos se sentirán libres de compartir cualquier tipo de problema. Sabremos que esto es verdad cuando los padres creen un perfil indiquen que desean mantener privacidad en sus datos.
 
 
 ### #1
@@ -21,15 +25,8 @@ _Cómo podemos hacer que los padres puedan obtener información de otros padres?
 _Cómo podemos hacer para que las tecnologías de información influyan en la paternidad activa?_  
 **Hipótesis:** Nosotros creemos que creando una aplicación móvil para padres donde puedan compartir y obtener experiencias de otros padres, ayudaremos a que los padres participen activamente en la crianza de sus hijos.
 
-
-
 ### #3
-**Insight:** Los padres desean compartir sus problemas con libertad.  
-_Cómo podemos hacer para que los padres puedan compartir cualquier tipo de problemas sin temor a prejuicios?_  
-**Hipótesis1:** Nosotros creemos que creando un sitio colaborativo para padres, ellos se sentirán más confiados y sin temor a prejuicios para compartir sus problemas con otros padres con quienes no tengan ningún vínculo afectivo.  
-**Hipótesis2:** Nosotros creemos que permitiendo a los padres compartir  sus problemas de manera anónima.  
-**Hipótesis3:** Creemos que si los padres no necesitasen registrarse antes o iniciar sesión para participar, estos se sienten libres para compartir sus experiencias con los demás.
-
+  
 
 
 ### #5
