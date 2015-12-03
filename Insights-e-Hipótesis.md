@@ -6,7 +6,8 @@ _Cómo podemos hacer para que los padres puedan acceder a la información en bas
 ### #2
 **Insight:** Los padres necesitan guiarse de acuerdo a temas más específicos para cada categoría.
 _Cómo podemos hacer para que los padres puedan buscar información específica en los diferentes temas de crianza?_  
-**Hipótesis:** Nosotros creemos que agregando un buscador de palabras claves podemos ayudar al padre a encontrar lo que necesita de forma rápida. Esto lo sabremos cuando se vea un uso elevado del buscador. 
+**Hipótesis:** Nosotros creemos que agregando un buscador de palabras claves podemos ayudar al padre a encontrar lo que necesita de forma rápida. Esto lo sabremos cuando se vea un uso elevado del buscador.  
+**Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.
 
 ### #1
 **Insight:** Los padres están interesados en un medio de información que los ayuden con las tareas de paternidad.  
