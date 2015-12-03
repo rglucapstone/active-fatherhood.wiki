@@ -1,5 +1,3 @@
-### Interation or Sprint planning meeting
-
 ### Sprint 1 : 03-dic al 24-dic (3 semanas)
 https://drive.google.com/file/d/0B3g9Mqr7v5muQ3doMTRvRHNTSDg
 
