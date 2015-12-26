@@ -1,6 +1,7 @@
 ### Objetivos  
 Implementación de las funcionalidades y layouts básicos de interacción : como login y registro de usuarios, selección de tópicos (categorías), responder a una pregunta, listado de preguntas, hacer una nueva pregunta, validación de respuestas.
 
+### Hipótesis & Resultados & Trabajo Futuro
 ### #1
 **Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
 _Cómo podemos hacer para que los padres puedan acceder a la información en base a su necesidad de forma fácil y rápida?_  
@@ -48,3 +49,7 @@ _Cómo podemos hacer para que los padres puedan obtener información profesional
 **Hipótesis:** Nosotros creemos que permitiendo agregar la profesión e información de contacto en los perfiles de usuario, entonces los profesionales como pediatras, doctores, abogados, etc, podrían estar interesados en participar y brindar información confiable. Nosotros sabremos que esto es verdad cuando los padres accedan con más frecuencia al perfil de los profesionales.  
 
 **Resultados:** Cierto padres no tienen problema en compartir información de contacto. Pero esto no se ha podido validar con algún profesional, de si tienen interés en participar colaborando a otros padres, y tener la posibilidad de que se contacten por externo.
+
+### Planificación
+03-dic al 24-dic (3 semanas)
+https://drive.google.com/file/d/0B3g9Mqr7v5muQ3doMTRvRHNTSDg 
