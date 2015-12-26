@@ -3,8 +3,8 @@
 **Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
 _Cómo podemos hacer para que los padres puedan acceder a la información en base a su necesidad de forma fácil y rápida?_  
 **Hipótesis:** Nosotros creemos que categorizando el contenido en tópicos generales relacionados con crianza, conseguiremos que los padres puedan buscar lo que necesitan de forma eficiente y rápida. 
-**Resultados:** Los padres se sintieron cómodos con los tópicos, pero decían que era muy general y que necesitaban alguna opción para ser más específicos en lo que buscan.
-**Trabajo futuro:** Implementación de un pequeño buscador de palabras claves.
+**Resultados:** Los padres se sintieron cómodos con los tópicos, pero decían que era muy general y que necesitaban alguna opción para ser más específicos en lo que buscan. 
+**Trabajo futuro:** Implementación de un pequeño buscador de palabras claves. 
 
 
 ### #2
