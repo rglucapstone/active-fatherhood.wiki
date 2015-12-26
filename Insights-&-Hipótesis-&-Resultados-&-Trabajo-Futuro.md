@@ -1,4 +1,4 @@
-
+### #Sprint 1
 ### #1
 **Insight:** Los padres están interesados en diferentes temas relacionados con crianza de los hijos.
 _Cómo podemos hacer para que los padres puedan acceder a la información en base a su necesidad de forma fácil y rápida?_  
@@ -7,7 +7,7 @@ _Cómo podemos hacer para que los padres puedan acceder a la información en bas
 
 **Resultados:** Los padres se sintieron cómodos con los tópicos, pero decían que era muy general y que necesitaban alguna opción para ser más específicos en lo que buscan. 
 
-**Trabajo futuro:** Implementación de un pequeño buscador de palabras claves. 
+**Trabajo futuro:** Implementación de un pequeño buscador a través de palabras claves.
 
 
 ### #2
