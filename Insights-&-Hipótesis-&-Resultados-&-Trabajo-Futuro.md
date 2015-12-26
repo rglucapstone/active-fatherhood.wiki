@@ -9,7 +9,7 @@ _Cómo podemos hacer para que los padres puedan acceder a la información en bas
 
 **Trabajo futuro:** Implementación de un pequeño buscador a través de palabras claves.
 
-### #3
+### #2
 **Insight:** Los padres desean obtener información de otros padres con experiencias similares.  
 _Cómo podemos hacer que los padres puedan obtener información de otros padres?_  
 
@@ -19,6 +19,15 @@ _Cómo podemos hacer que los padres puedan obtener información de otros padres?
 
 **Trabajo futuro:** Mejorar la interacción entre padres mediante un sistema de notificaciones inmediatas, cuando otro padre responde a una pregunta que hayas hecho.
 
+### #3
+**Insight:** Padres buscan información validada acerca de paternidad.  
+_Cómo podemos hacer para que los padres obtengan información de padres con credibilidad?_  
+
+**Hipótesis:** Nosotros creemos que creando perfiles de usuario con información de las aportaciones realizadas y valoradas, lograremos que los padres puedan elegir información más confiable. Sabremos que esto es verdad cuando se identifique que los padres acceden con frecuencia a perfiles de usuario.  
+
+**Resultados:** La información de las aportaciones en el perfil de cada padre resultó de mucha ayuda para confiar en una respuesta dada, pero nos dijeron que además necesitaban saber otras características del padre.
+
+**Trabajo futuro:** Perfil de usuario con más información del padre, como: número de hijos, estado sentimental (casado, soltero, divorciado, etc), tópicos de interés.
 
 ### Sprint 2
 ### #2
@@ -26,7 +35,6 @@ _Cómo podemos hacer que los padres puedan obtener información de otros padres?
 _Cómo podemos hacer para que los padres puedan buscar información específica en los diferentes temas de crianza?_  
 **Hipótesis:** Nosotros creemos que agregando un buscador de palabras claves podemos ayudar al padre a encontrar lo que necesita de forma rápida. Esto lo sabremos cuando se vea un uso elevado del buscador.  
 **Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.
-
 
 
 ### #4
@@ -39,7 +47,3 @@ _Cómo podemos hacer para que los padres puedan compartir cualquier tipo de prob
 _Cómo podemos hacer para que los padres puedan obtener información profesional de expertos en diferentes áreas?_  
 **Hipótesis:** Nosotros creemos que permitiendo agregar la profesión e información de contacto en los perfiles de usuario, entonces los profesionales como pediatras, doctores, abogados, etc, podrían estar interesados en participar y brindar información confiable. Nosotros sabremos que esto es verdad cuando los padres accedan con más frecuencia al perfil de los profesionales.
 
-### #6
-**Insight:** Padres buscan información validada acerca de paternidad.  
-_Cómo podemos hacer para que los padres obtengan información de padres con credibilidad?_  
-**Hipótesis:** Nosotros creemos que creando perfiles de usuario con información de las aportaciones realizadas y valoradas, lograremos que los padres puedan elegir información más confiable. Sabremos que esto es verdad cuando se identifique que los padres acceden con frecuencia a perfiles de usuario.
