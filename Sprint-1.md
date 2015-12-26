@@ -51,5 +51,5 @@ _Cómo podemos hacer para que los padres puedan obtener información profesional
 **Resultados:** Cierto padres no tienen problema en compartir información de contacto. Pero esto no se ha podido validar con algún profesional, de si tienen interés en participar colaborando a otros padres, y tener la posibilidad de que se contacten por externo.
 
 ### Planificación
-03-dic al 24-dic (3 semanas)
+03-dic al 24-dic (3 semanas)  
 https://drive.google.com/file/d/0B3g9Mqr7v5muQ3doMTRvRHNTSDg 
