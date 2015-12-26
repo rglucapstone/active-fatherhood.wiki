@@ -17,7 +17,10 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 **Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.  
 **Hipótesis:** Nosotros creemos que si damos la opción para crear grupos de padres (privados y públicos) según sus interéses en común, podremos ayudar a los padres a que se sientan más cómodos y confiables en participar, y que la interacción entre ellos sea inmediata y personalizada.  
 
+### #3
+**Insight:** Los padres necesitan estar motivados en participar y ayudar a otros padres.  
+**Hipótesis:** Nosotros creemos que implementando un sistema de "padres gurús", en donde existan niveles o jerarquías de padres según su experiencia, conocimiento, y validez de sus aportaciones, de acuerdo a las categorías; estos se sentirían motivados en ayudar a otros y así incrementar su nivel como padre colaborador. Ayudando también a los otros a convertirse en mejor padres. 
+
 ### Planificación  
 24-dic al 14-ene (3 semanas)  
 https://drive.google.com/file/d/0B3g9Mqr7v5mudG1NNDhEdWc5YzQ
-
