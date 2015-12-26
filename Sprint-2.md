@@ -10,14 +10,18 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 **Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.
 
 ### #2
+**Insight:** Los padres necesitan saber de forma inmediata cuandos otros padres han interactuado con ellos.    
+**Hipótesis:** Nosotros creemos que si implementamos un sistema de notificaciones, donde cuando un padre haga una pregunta, se lo alerte de forma inmediata cuando los otros padres las respondan. Y de forma viceversa, cuando alguien les haga un pregunta directa. Con esto ayudaremos a los padres a estar más interactivos entre ellos.
+
+### #3
 **Insight:** Los padres necesitan información de los padres para confiar en sus aportaciones.  
 **Hipótesis:** Nosotros creemos que si agregamos que para el perfil de padre sea necesario registrar más información personal, como: # de hijos, estado sentimental (casado, divorciado, etc), edad, interéses, entonces esto serviría de ayuda para los demás padres, y estos se sientan identificados y así puedan confiar en las aportaciones de ellos.  
 
-### #3
+### #4
 **Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.  
 **Hipótesis:** Nosotros creemos que si damos la opción para crear grupos de padres (privados y públicos) según sus interéses en común, podremos ayudar a los padres a que se sientan más cómodos y confiables en participar, y que la interacción entre ellos sea inmediata y personalizada.  
 
-### #3
+### #5
 **Insight:** Los padres necesitan estar motivados en participar y ayudar a otros padres.  
 **Hipótesis:** Nosotros creemos que implementando un sistema de "padres gurús", en donde existan niveles o jerarquías de padres según su experiencia, conocimiento, y validez de sus aportaciones, de acuerdo a las categorías; estos se sentirían motivados en ayudar a otros y así incrementar su nivel como padre colaborador. Ayudando también a los otros a convertirse en mejor padres. 
 
