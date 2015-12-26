@@ -14,8 +14,8 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 **Hipótesis:** Nosotros creemos que si agregamos que para el perfil de padre sea necesario registrar más información personal, como: # de hijos, estado sentimental (casado, divorciado, etc), edad, interéses, entonces esto serviría de ayuda para los demás padres, y estos se sientan identificados y así puedan confiar en las aportaciones de ellos.  
 
 ### #3
-**Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.
-**Hipótesis:** Nosotros creemos que si damos la opción para crear grupos de padres (privados y públicos) según sus interéses en común, podremos ayudar a los padres a que se sientan más cómodos y confiables en participar, y que la interacción entre ellos sea inmediata y personalizada.
+**Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.  
+**Hipótesis:** Nosotros creemos que si damos la opción para crear grupos de padres (privados y públicos) según sus interéses en común, podremos ayudar a los padres a que se sientan más cómodos y confiables en participar, y que la interacción entre ellos sea inmediata y personalizada.  
 
 ### Planificación  
 24-dic al 14-ene (3 semanas)  
