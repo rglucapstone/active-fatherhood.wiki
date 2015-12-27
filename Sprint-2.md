@@ -15,7 +15,7 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 
 ### #3
 **Insight:** Los padres necesitan información de los padres para confiar en sus aportaciones.  
-**Hipótesis:** Nosotros creemos que si agregamos que para el perfil de padre sea necesario registrar más información personal, como: # de hijos, estado sentimental (casado, divorciado, etc), edad, interéses, entonces esto serviría de ayuda para los demás padres, y estos se sientan identificados y así puedan confiar en las aportaciones de ellos.  
+**Hipótesis:** Nosotros creemos que si agregamos que para el perfil de padre sea necesario registrar más información personal, como: # de hijos, estado sentimental (casado, divorciado, etc), edad, interéses, entonces esto serviría de ayuda para los demás padres, donde se sientan identificados y así puedan confiar en las aportaciones de ellos.  
 
 ### #4
 **Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.  
