@@ -24,12 +24,16 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 **Trabajo futuro:** Que se muestre un historial o detalle de las preguntas, respuestas, posts hechos. Y sobre de que temas específicos son estas aportaciones.  
 
 ### #4
-**Insight:** Los padres desean interactuar con otros padres en espacios más privados y de interéses comunes.  
-**Hipótesis:** Nosotros creemos que si damos la opción para crear grupos de padres (privados y públicos) según sus interéses en común, podremos ayudar a los padres a que se sientan más cómodos y confiables en participar, y que la interacción entre ellos sea inmediata y personalizada.  
+**Insight:** Los padres necesitan estar motivados en participar y ayudar a otros padres.  
+**Hipótesis:** Nosotros creemos que implementando un sistema de "padres gurús", en donde existan niveles o jerarquías de padres según su experiencia, conocimiento, y validez de sus aportaciones, de acuerdo a las categorías; estos se sentirían motivados en ayudar a otros y así incrementar su nivel como padre colaborador. Ayudando también a los otros a convertirse en mejor padres.  
+**Resultados:** A todos los padres les agradó mucho esto de los padres gurús, porque dicen que es como un desafío o competencia sana entre ellos, para demostrar que tan buenos padres son.  
+**Trabajo futuro:** Mejorar los criterios y parámetros de ir subiendo de nivel como padre gurú, y considerar aplicar o basarse también en las valoraciones a sus aportaciones. No solo en los votos directos de otros padres.
 
 ### #5
-**Insight:** Los padres necesitan estar motivados en participar y ayudar a otros padres.  
-**Hipótesis:** Nosotros creemos que implementando un sistema de "padres gurús", en donde existan niveles o jerarquías de padres según su experiencia, conocimiento, y validez de sus aportaciones, de acuerdo a las categorías; estos se sentirían motivados en ayudar a otros y así incrementar su nivel como padre colaborador. Ayudando también a los otros a convertirse en mejor padres. 
+**Insight:** Los padres desean compartir y demostrar sus conocimientos y experiencias.  
+**Hipótesis:** Nosotros creemos que si permitimos a los padres contar o publicar sin restricciones sus experiencias como padres. Lograremos que los propios padres que postean se involucren más y además ayudar a los otros padres a obtener información útil de padres experimentados.  
+**Resultados:** No todos los padres se sintieron con confianza de contar sus historias o experiencias. Pero que si existan configuraciones de anónimato lo podrían hacer.  
+**Trabajo futuro:** Implementar reglas o configuraciones de privacidad en los posts hechos por padres experimentados.
 
 ### Planificación  
 24-dic al 14-ene (3 semanas)  
