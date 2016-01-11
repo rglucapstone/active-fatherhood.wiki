@@ -20,4 +20,4 @@ Reforzar y mejorar la personalización de la información mostrada a cada padre,
 
 ### Planificación  
 14-ene al 04-feb (3 semanas)  
-https://drive.google.com/file/d/0B3g9Mqr7v5mudG1NNDhEdWc5YzQ
+https://drive.google.com/file/d/0B3g9Mqr7v5muOW9xX2VoREc5Mk0
