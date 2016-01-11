@@ -1,5 +1,5 @@
-### Objetivos  
-Implementación de nuevos features que sean distintivos para padres y que los involucren en una participación más activa y personalizada con otros padres, como son: las notificaciones de respuestas, la creación de grupos según interéses en común, más información sobre el padre para su perfil, esquema de padre gurú (según su experiencia, conocimiento y aportaciones).
+### Objetivos & Metas
+Implementación de nuevos features que sean distintivos para padres y que los involucren en una participación más activa y personalizada con otros padres, como son: las notificaciones de respuestas, más información sobre el padre para su perfil, esquema de padre gurú (según su experiencia, conocimiento y aportaciones).
 
 
 ### Hipótesis
@@ -7,7 +7,9 @@ Implementación de nuevos features que sean distintivos para padres y que los in
 **Insight:** Los padres necesitan guiarse de acuerdo a temas más específicos para cada categoría.
 _Cómo podemos hacer para que los padres puedan buscar información específica en los diferentes temas de crianza?_  
 **Hipótesis:** Nosotros creemos que agregando un buscador de palabras claves podemos ayudar al padre a encontrar lo que necesita de forma rápida. Esto lo sabremos cuando se vea un uso elevado del buscador.  
-**Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.
+**Hipótesis:** Nosotros creemos que mostrando sub-categorías a manera de tags seleccionables podremos ayudar a los padres a realizar una búsqueda más específica de lo que necesiten. Sabremos que esto es verdad cuando veamos que los padres se desenvuelvan bien en el uso de tags.  
+**Resultados:** Con la selección previa de tópicos para mostrarles la información filtrada se mostraron a gusto, pero el buscador fue un complemento para obtener temas más específicos.
+**Trabajo futuro:** Posible implementación de autocompletado del texto según los temas o tags ya registrados.
 
 ### #2
 **Insight:** Los padres necesitan saber de forma inmediata cuandos otros padres han interactuado con ellos.    
