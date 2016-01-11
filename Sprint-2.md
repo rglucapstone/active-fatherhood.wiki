@@ -13,9 +13,9 @@ _Cómo podemos hacer para que los padres puedan buscar información específica 
 
 ### #2
 **Insight:** Los padres necesitan saber de forma inmediata cuandos otros padres han interactuado con ellos.    
-**Hipótesis:** Nosotros creemos que si implementamos un sistema de notificaciones, donde cuando un padre haga una pregunta, se lo alerte de forma inmediata cuando los otros padres las respondan. Y de forma viceversa, cuando alguien les haga un pregunta directa. Con esto ayudaremos a los padres a estar más interactivos entre ellos.
-**Resultados:** Todos los padres respondieron de forma satisfactoria ante la presencia de notificaciones de sus preguntas hechas. Indicaron que esto los ayuda a integrarse más con la aplicación y seguir usándola.
-**Trabajo futuro:** Que el detalle de la notificación tenga más información sobre la respuesta. Y que las notificaciones se las pueda configurar.
+**Hipótesis:** Nosotros creemos que si implementamos un sistema de notificaciones, donde cuando un padre haga una pregunta, se lo alerte de forma inmediata cuando los otros padres las respondan. Y de forma viceversa, cuando alguien les haga un pregunta directa. Con esto ayudaremos a los padres a estar más interactivos entre ellos.  
+**Resultados:** Todos los padres respondieron de forma satisfactoria ante la presencia de notificaciones de sus preguntas hechas. Indicaron que esto los ayuda a integrarse más con la aplicación y seguir usándola.  
+**Trabajo futuro:** Que el detalle de la notificación tenga más información sobre la respuesta. Y que las notificaciones se las pueda configurar.  
 
 ### #3
 **Insight:** Los padres necesitan información de los padres para confiar en sus aportaciones.  
